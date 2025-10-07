@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Call Reminder</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet"/>
+  </head>
+
+
+  <body>
+     <div class="form">
+  <form action="">
+    <h2>New Call</h2>
+    
+    <label for="image">Image URL</label>
+    <input
+      type="text"
+      id="image"
+      placeholder="https://example.com/photo.jpg"
+      required
+    />
+
+    <label for="name">Full Name</label>
+    <input
+      type="text"
+      id="name"
+      placeholder="Enter full name"
+      required
+    />
+
+    <label for="town">Home Town</label>
+    <input
+      type="text"
+      id="town"
+      placeholder="e.g., Sans Francisco"
+      required
+    />
+
+    <label for="purpose">Purpose</label>
+    <input
+      type="text"
+      id="purpose"
+      placeholder="e.g., Quick appointment note"
+      required
+    />
+
+    <label>Category</label>
+    <div class="radio-group" required>
+      <label><input type="radio" name="category" value="Emergency" required /> Emergency</label>
+      <label><input type="radio" name="category" value="Important"/> Important</label>
+      <label><input type="radio" name="category" value="Urgent"/> Urgent</label>
+      <label><input type="radio" name="category" value="No Rush"/> No Rush</label>
+    </div>
+
+    <button type="submit" class="create-btn">Create Note</button>
+    <button type="button" class="close-btn">Close</button>
+  </form>
+</div>
+
+    <div id="main">
+    
+  <div class="stack">
+    <!-- Top Card -->
+    <div class="cards"></div>
+
+    <div class="side-buttons">
+      <button class="side-btn addBtn"><i class="ri-add-line"></i></button>
+      <button class="side-btn upBtn"><i class="ri-arrow-up-s-line"></i></button>
+      <button class="side-btn downBtn"><i class="ri-arrow-down-s-line"></i></button>
+    </div>
+
+    <!-- Color dots -->
+    <div class="colors"> 
+      <div class="dot red"></div> 
+    <div class="dot orange"></div> 
+    <div class="dot blue"></div>
+     <div class="dot green"></div> 
+    </div>
+  </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
